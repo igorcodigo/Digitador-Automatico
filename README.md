@@ -1,5 +1,9 @@
 # Projeto de Digitador para Acessibilidade e Inclusão
 
+<!-- repos-pai:inicio -->
+> **Repositório pai:** [`Projetos_Em_Ideacao__Automacao_RPA__Sites`](https://github.com/igorcodigo/Projetos_Em_Ideacao__Automacao_RPA__Sites) — pasta `Projetos_Em_Ideacao/Automacao_RPA/Sites`
+<!-- repos-pai:fim -->
+
 ## Visão Geral
 Este projeto tem como objetivo promover a inclusão digital e a acessibilidade para pessoas com deficiência motora. A ferramenta desenvolvida automatiza a digitação de textos, possibilitando que usuários com dificuldades motoras possam interagir de maneira mais eficiente com dispositivos eletrônicos.
 
